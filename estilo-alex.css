@@ -166,3 +166,102 @@ footer {
     margin-top: 120px;
    
 }
+
+
+.feedback {
+    width: 100%;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.feedback-container {
+    width: 100%;
+    max-width: 650px;
+    padding: 35px;
+    background: #17141f;
+    border: 1px solid #483080;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(138, 43, 226, 0.12);
+}
+
+.feedback h2 {
+    color: BlueViolet;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.feedback-desc {
+    color: #aaa;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.feedback-inputs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.feedback input,
+.feedback textarea {
+    width: 100%;
+    padding: 14px;
+    background: #211c2b;
+    border: 1px solid #393044;
+    border-radius: 8px;
+    color: white;
+    outline: none;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+
+.feedback input:focus,
+.feedback textarea:focus {
+    border-color: BlueViolet;
+    box-shadow: 0 0 8px rgba(138, 43, 226, 0.3);
+}
+
+.feedback textarea {
+    min-height: 140px;
+    resize: vertical;
+    margin-bottom: 15px;
+}
+
+.feedback button {
+    width: 100%;
+    padding: 14px;
+    background: BlueViolet;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.feedback button:hover {
+    background: #7029c4;
+    transform: translateY(-2px);
+}
+
+#feedback-status {
+    text-align: center;
+    margin-top: 15px;
+    color: #b58aff;
+}
+
+@media (max-width: 550px) {
+    .feedback-inputs {
+        flex-direction: column;
+    }
+
+    .feedback-container {
+        padding: 22px;
+    }
+}
+
+
